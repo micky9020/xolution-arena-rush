@@ -1,0 +1,17 @@
+{
+  "passed": 11,
+  "scope": "JavaScript logic in VM with DOM/storage stubs; not real browser rendering or browser event testing",
+  "checks": [
+    "3 active choices initially",
+    "correct selection scores and streak grows",
+    "wrong choice penalises score and resets streak",
+    "phase 2 has 4 choices",
+    "phase 3 has 5 choices",
+    "time expires at 45 seconds",
+    "score is saved",
+    "reset returns to ready",
+    "leaderboard persists",
+    "10 repeated sessions reset cleanly",
+    "leaderboard capped at eight"
+  ]
+}
