@@ -4,6 +4,9 @@
 A 45-second, nine-tile reaction challenge with shape matching, escalating difficulty, score streaks, accuracy, reaction statistics, clean player reset and a local leaderboard. Mouse, touch or numeric keyboard controls. No account, paid API, external assets, network or tracking. All symbols and interface styling are original (basic geometric glyphs).
 
 ## Run
+
+Public demo: https://micky9020.github.io/xolution-arena-rush/
+
 Open index.html in a current browser. For same-origin leaderboard synchronization across windows, run `python -m http.server 8000` in this directory and visit http://localhost:8000. The leaderboard button opens a separate display; place it on a second monitor if desired. It uses browser localStorage on the same origin/profile. The leaderboard is casual booth entertainment, not a tamper-proof competitive ranking. If storage is blocked, it persists only for the session.
 
 ## Gameplay
@@ -15,6 +18,6 @@ Organizer: https://cloud9.devpost.com/
 Category requirements: https://cloud9.devpost.com/details/submission-specifics
 Due: 2027-01-12 14:00 Peru (UTC−05:00).
 
-The prototype is designed to meet the short-session, simple controls, clean reset and offline leaderboard objectives. It was initially developed with ChatGPT and tested with 11 JavaScript VM checks using DOM/storage stubs; real-browser tests are provided but not yet run because Chromium was unavailable. **Actual JetBrains IDE usage is pending**; do not describe this prototype as a completed qualifying submission until meaningful development and validation in a JetBrains tool has been performed and documented. No JetBrains-generated project metadata has been fabricated. GRID data is optional; none is used.
+The prototype is designed to meet the short-session, simple controls, clean reset and offline leaderboard objectives. It was initially developed with ChatGPT and tested with 11 JavaScript VM checks using DOM/storage stubs; a real browser QA run was subsequently completed on the public deployment. See [BROWSER_QA.md](BROWSER_QA.md). **Actual JetBrains IDE usage is pending**; do not describe this prototype as a completed qualifying submission until meaningful development and validation in a JetBrains tool has been performed and documented. No JetBrains-generated project metadata has been fabricated. GRID data is optional; none is used.
 
 Next: install/open the free core features of PyCharm (or another eligible JetBrains IDE), carry out a genuine improvement and test it, retain authentic IDE evidence, update the methodology, publish the final demo and submit for judging. No paid plans or paid tools.
