@@ -21,3 +21,8 @@ Due: 2027-01-12 14:00 Peru (UTC−05:00).
 The prototype is designed to meet the short-session, simple controls, clean reset and offline leaderboard objectives. It was initially developed with ChatGPT and tested with 11 JavaScript VM checks using DOM/storage stubs; a real browser QA run was subsequently completed on the public deployment. See [BROWSER_QA.md](BROWSER_QA.md). **Actual JetBrains IDE usage is pending**; do not describe this prototype as a completed qualifying submission until meaningful development and validation in a JetBrains tool has been performed and documented. No JetBrains-generated project metadata has been fabricated. GRID data is optional; none is used.
 
 Next: install/open the free core features of PyCharm (or another eligible JetBrains IDE), carry out a genuine improvement and test it, retain authentic IDE evidence, update the methodology, publish the final demo and submit for judging. No paid plans or paid tools.
+
+
+**Browser gameplay demo (published 2026-12-31):** https://youtu.be/ylBkPrqhiFw
+
+This video documents the current browser-tested prototype; it is not evidence of JetBrains IDE use or official contest submission.
